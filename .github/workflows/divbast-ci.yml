@@ -53,7 +53,7 @@ jobs:
 
       # The tools and the environment mise.toml names: Go, golangci-lint,
       # actionlint and shellcheck, GOTOOLCHAIN=local and GOFLAGS=-tags=sqlite
-      - uses: jdx/mise-action@90f833d396d0cc3674b631d2d225e306476c303a # v5.2.10
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           version: ${{ env.MISE_VERSION }}
 
